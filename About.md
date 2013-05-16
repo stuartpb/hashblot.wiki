@@ -1,4 +1,4 @@
-Hashblot is a simple site/tool/library/function/method for hash visualization.
+Hashblot is a simple site / tool / library / function / method for hash visualization, created by [Stuart P. Bentley](http://stuartpb.com).
 
 ## What it does
 
@@ -11,7 +11,7 @@ Hashblot runs any given string of characters through a [hash function][] to prod
 - Generating abstract art from random phrases (if you like doing this, you may also like http://www.random-art.org/)
 - Mashing the keyboard to generate random designs for inspiration
 - Using your email address + the domain of a site to come up with a ["correct horse battery staple"][]-style password
-  - This is the 
+  - A site for storing reminders for passwords concieved using this method is being developed at [blot.pw](https://github.com/stuartpb/blot.pw).
 
 ["correct horse battery staple"]: http://xkcd.com/936/
 
