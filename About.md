@@ -17,10 +17,4 @@ Hashblot runs any given string of characters through a [hash function][] to prod
 
 ## For nerds
 
-hashblot is available as an NPM module (no bower yet, sorry):
-
-```
-npm install --save hashblot
-```
-
-The function `hashblot.qp` takes in any hexadecimal string with a length divisible by 8 and converts it to a series of SVG path instructions to draw quadratic Bézier curves (basically, just a 'Q' + decimal values for every 4 bytes, plus the last two at the beginning preceded with 'M' so the path closes correctly). The `hashblot.sha1qp` function takes a string, and returns the `hashblot.qp` output of the SHA-1 hash (to use it in the browser, you'll need to include [jsSHA](https://github.com/Caligatio/jsSHA) first). To draw this, create an `<svg>` element containing a `<path>`, then assign the return value to the `'d'` attribute.
+If you want more information about the implementation of hashblot and how you can use it yourself, [browse the code and read the readme](https://github.com/stuartpb/hashblot).
