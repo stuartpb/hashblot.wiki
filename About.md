@@ -19,3 +19,8 @@ Hashblot runs any given string of characters through a [hash function][] to prod
 ## For nerds
 
 If you want more information about the implementation of hashblot and how you can use it yourself, [browse the code and read the readme](https://github.com/stuartpb/hashblot).
+
+## If you like hashblot, you may also like...
+
+- http://blot.pw - the site hashblot was developed for!
+- http://webchemy.org/ - A tool for making hashblot-like drawings.
